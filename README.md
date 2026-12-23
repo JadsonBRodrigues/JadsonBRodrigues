@@ -24,6 +24,17 @@
   <img src="https://skillicons.dev/icons?i=linux,windows,bash,powershell,git,github,html,css,js,ts,react,java,cs" alt="Technologies">
 </p>
 
+## Certifications
+
+- **[CCNA: Introduction to Networks](https://www.credly.com/badges/4dc63ec8-aadb-4bdf-b186-81910a662891/linked_in_profile)** — Cisco  
+  Issued November 2026
+
+- **[IT Essentials](https://www.credly.com/badges/bbd60e86-f689-4fc0-8bb7-e124d4bb6f3b/linked_in_profile)** — Cisco  
+  Issued July 2026
+
+- **Hardware and Upgrade Support** — Cisco  
+  Issued March 2026
+
 ## Featured Projects
 
 - **[CentOS 10 Web Automation](https://github.com/JadsonBRodrigues/centos10-web-automation)** — Bash automation for deploying and hardening a web server environment on CentOS Stream 10.
