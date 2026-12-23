@@ -16,13 +16,17 @@
 
 ---
 
-## About me
+# 👋 Welcome to my profile 👋
 
-I'm an IT infrastructure and networking professional in training, currently completing a **Technical Course in Computer Networks and Systems Management at ATEC**, in Portugal.
+**Networking &amp; IT Infrastructure Student @ ATEC**
 
-My main interests are **networking, network operations, implementation and troubleshooting**. I enjoy building lab environments, configuring network services, and learning how to design, secure and maintain reliable infrastructure.
+**Computer Networks &amp; Systems Management @ ATEC**
 
-I'm currently strengthening my networking knowledge through **CCNA studies**, with the goal of pursuing a career in network engineering.
+**CCNA 1–3 Coursework Completed | Certification in Progress**
+
+**Network Operations &amp; Implementation**
+
+**Routing &amp; Switching Enthusiast**
 
 ## Technologies
 
