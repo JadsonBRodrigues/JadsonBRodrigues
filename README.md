@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/185822435?v=4" width="160" alt="Jadson Rodrigues">
-</p>
-
 # <p align="center">👋 Hi, I'm Jadson Rodrigues</p>
 
 <p align="center">
