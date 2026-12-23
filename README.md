@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://jadsonbrodrigues.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20my%20website-12d640?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio">
+  <a href="https://www.linkedin.com/in/jadson-rodrigues/">
+    <img src="https://img.shields.io/badge/LinkedIn-My%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://github.com/JadsonBRodrigues">
     <img src="https://img.shields.io/badge/GitHub-JadsonBRodrigues-181717?style=for-the-badge&logo=github" alt="GitHub">
