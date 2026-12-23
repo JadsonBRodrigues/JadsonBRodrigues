@@ -32,7 +32,7 @@
 - **[IT Essentials](https://www.credly.com/badges/bbd60e86-f689-4fc0-8bb7-e124d4bb6f3b/linked_in_profile)** — Cisco  
   Issued July 2026
 
-- **Hardware and Upgrade Support** — Cisco  
+- **[Hardware and Upgrade Support](https://www.credly.com/earner/earned/badge/30581eca-11c2-4f4e-9a44-b9fe3a6fc6f8)** — Cisco  
   Issued March 2026
 
 ## Featured Projects
