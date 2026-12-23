@@ -1,8 +1,11 @@
 # <p align="center">👋 Hi, I'm Jadson Rodrigues</p>
 
 <p align="center">
-  <strong>Networking &amp; IT Infrastructure</strong><br>
-  Network Operations · Routing &amp; Switching · Systems Administration
+  <strong>Networking &amp; IT Infrastructure Student @ ATEC</strong><br>
+  <strong>Computer Networks &amp; Systems Management @ ATEC</strong><br>
+  <strong>CCNA 1–3 Coursework Completed | Certification in Progress</strong><br>
+  <strong>Network Operations &amp; Implementation</strong><br>
+  <strong>Routing &amp; Switching Enthusiast</strong>
 </p>
 
 <p align="center">
@@ -15,18 +18,6 @@
 </p>
 
 ---
-
-# 👋 Welcome to my profile 👋
-
-**Networking &amp; IT Infrastructure Student @ ATEC**
-
-**Computer Networks &amp; Systems Management @ ATEC**
-
-**CCNA 1–3 Coursework Completed | Certification in Progress**
-
-**Network Operations &amp; Implementation**
-
-**Routing &amp; Switching Enthusiast**
 
 ## Technologies
 
