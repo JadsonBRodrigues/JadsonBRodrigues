@@ -24,26 +24,11 @@ My main interests are **networking, network operations, implementation and troub
 
 I'm currently strengthening my networking knowledge through **CCNA studies**, with the goal of pursuing a career in network engineering.
 
-## Technologies & Tools
+## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,windows,bash,powershell,aws,git,github,html,css,js,ts,react,java,cs" alt="Technologies and tools">
+  <img src="https://skillicons.dev/icons?i=linux,windows,bash,powershell,git,github,html,css,js,ts,react,java,cs" alt="Technologies">
 </p>
-
-**Networking:** TCP/IP · VLANs · Routing & Switching · OSPF · DNS · DHCP · NAT · VPN · ACLs · SSH
-
-**Infrastructure & Systems:** Linux · Windows Server · VMware · Zabbix · VyOS · pfSense · Fortinet
-
-**Scripting & Development:** Bash · PowerShell · C# · Java · HTML · CSS · JavaScript · TypeScript · React
-
-**Other tools:** Git · GitHub · SQL Server · Power BI · Jira
-
-## Education & Training
-
-- **ATEC – Academia de Formação** — Technical Course in Computer Networks and Systems Management *(2026)*
-- **Cisco Networking Academy** — CCNA 1, 2 and 3 coursework completed; preparing for the certification exam
-- **AWS** — Cloud Practitioner training
-- **Cisco** — IT Essentials; Hardware and Upgrade Support
 
 ## Featured Projects
 
