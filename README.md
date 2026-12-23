@@ -1,7 +1,6 @@
 # <p align="center">👋 Hi, I'm Jadson Rodrigues</p>
 
 <p align="center">
-  <strong>Networking &amp; IT Infrastructure Student @ ATEC</strong><br>
   <strong>Computer Networks &amp; Systems Management @ ATEC</strong><br>
   <strong>CCNA 1–3 Coursework Completed | Certification in Progress</strong><br>
   <strong>Network Operations &amp; Implementation</strong><br>
